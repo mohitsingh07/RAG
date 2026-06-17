@@ -1,0 +1,17 @@
+fastapi
+
+uvicorn
+
+chromadb
+
+google-genai
+
+prometheus-client
+
+python-dotenv
+
+pydantic
+
+tiktoken
+
+numpy
